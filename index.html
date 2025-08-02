@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Basketball Scoreboard</title>
+</head>
+<body>
+    <div class="main grid-container">
+      <div class="team-label">
+        <p>HOME</p>
+      </div>
+      <div class="team-label">
+        <p>GUEST</p>
+      </div>
+      <div class="score-box">
+        <div class="home-score">
+          <p id="home-tally">0</p>
+          <p class="score-shadow">888</p>
+        </div>
+      </div>
+      <div class="score-box">
+        <div class="guest-score">
+          <p id="guest-tally">0</p>
+          <p class="score-shadow">888</p>
+        </div>
+      </div>
+      <div class="home-increment incrementors">
+        <button onclick="onePointHome()" class="one-point">+1</button>
+        <button onclick="twoPointsHome()" class="two-points">+2</button>
+        <button onclick="threePointsHome()" class="three-points">+3</button>
+      </div>
+      <div class="guest-increment incrementors">
+        <button onclick="onePointGuest()" class="one-point">+1</button>
+        <button onclick="twoPointsGuest()" class="two-points">+2</button>
+        <button onclick="threePointsGuest()" class="three-points">+3</button>
+      </div>
+      <div class="reset-column">
+        <button onclick="resetScore()" class="reset-score">Reset Score</button>
+      </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
